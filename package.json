@@ -63,6 +63,9 @@
     "vitest": "^5.0.5"
   },
   "packageManager": "yarn@4.19.0",
+  "resolutions": {
+    "tar": "npm:8.0.4"
+  },
   "dependenciesMeta": {
     "sharp": {
       "built": true
