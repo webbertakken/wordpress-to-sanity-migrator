@@ -1029,7 +1029,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/client@npm:^8.0.0, @sanity/client@npm:^8.17.0":
+"@sanity/client@npm:^8.0.0, @sanity/client@npm:^8.18.0":
   version: 8.18.0
   resolution: "@sanity/client@npm:8.18.0"
   dependencies:
@@ -1041,24 +1041,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/media-library-types@npm:^1.8.0":
-  version: 1.8.0
-  resolution: "@sanity/media-library-types@npm:1.8.0"
-  peerDependencies:
-    "@sanity/types": ^4.0.0 || ^5.0.0 || ^6.0.0
-  checksum: 10/ef5e1909b21b1f32fbd3ffbb5d4eedc1efd314ae0a3cafdb5a87ccbf8d9c08e9ea6d3be06ad5066e710d3ff91c0887429efa79e378106fc5d2ae60b7c0f44090
-  languageName: node
-  linkType: hard
-
-"@sanity/types@npm:^6.0.0":
-  version: 6.27.0
-  resolution: "@sanity/types@npm:6.27.0"
+"@sanity/types@npm:^7.0.0":
+  version: 7.0.0
+  resolution: "@sanity/types@npm:7.0.0"
   dependencies:
-    "@sanity/client": "npm:^8.17.0"
-    "@sanity/media-library-types": "npm:^1.8.0"
+    "@sanity/client": "npm:^8.18.0"
   peerDependencies:
     "@types/react": "*"
-  checksum: 10/a9270dd04cc65e33320ddd6990818b1f47dcdf249646b8bbad8966d23e06d36826b1d284ccde996ac6e488112371ef2aae9c577cb0a622f31512dd1199750b15
+  checksum: 10/6541d987ab9e4f8f2c61105e55e1178fecc6ac85101a307a2d08f883f845777d301352fc5be779fa69279d280167dbbd6fec7f05ca55888654a591ac06f8f032
   languageName: node
   linkType: hard
 
@@ -3835,7 +3825,7 @@ __metadata:
   resolution: "wordpress-to-sanity-migrator@workspace:."
   dependencies:
     "@sanity/client": "npm:^8.0.0"
-    "@sanity/types": "npm:^6.0.0"
+    "@sanity/types": "npm:^7.0.0"
     "@tailwindcss/postcss": "npm:^4.3.3"
     "@testing-library/dom": "npm:^10.4.1"
     "@testing-library/jest-dom": "npm:^8.0.0"
