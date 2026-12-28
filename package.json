@@ -64,7 +64,7 @@
   },
   "packageManager": "yarn@4.19.0",
   "resolutions": {
-    "tar": "npm:tar@8.2.0"
+    "tar": "npm:tar@8.1.10"
   },
   "dependenciesMeta": {
     "sharp": {
